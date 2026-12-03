@@ -1,38 +1,36 @@
-# Diwakar Gupta's Portfolio
+# diwakar-gupta.github.io
 
-![Portfolio Screenshot](images/screenshot.png)
+Personal portfolio of **Diwakar Gupta**, a backend & distributed-systems engineer.
+Live at **https://diwakar-gupta.github.io/**
 
-This is my personal portfolio website showcasing my skills, experience, and projects. The website features a modern, responsive design with animations and interactive elements.
+## What's on the page
 
-## Features
+- **Hero with a live pipeline simulation:** an animated event-driven sync (Azure Functions → Service Bus → SuccessFactors / Darwinbox) with retries and a dead-letter queue, modelled on the systems I build at TurboHire.
+- **Impact strip:** 30× faster onboarding, 62% faster sync, 90% less manual effort, 685 problems served free.
+- **Case studies:** problem → what I built → outcome, each with a before/after visual.
+- **Open source:** Pepper (a DSA platform with a local judge, $0 hosting) and Kaelix (a Rust terminal editor on crates.io), plus smaller projects.
+- **Command palette:** press <kbd>Ctrl/⌘ K</kbd> or <kbd>/</kbd> to jump anywhere.
 
-- Responsive design that works on all devices
-- Animated sections with scroll effects
-- Interactive particle.js background
-- Project showcase with screenshots
-- Contact form
-- Mobile-friendly navigation
+## Stack
 
-## Technologies Used
+Handwritten HTML, CSS and vanilla JS with no build step and no dependencies (only Google Fonts).
+Responsive down to 320px, keyboard-accessible, and respects `prefers-reduced-motion`.
 
-- HTML5
-- CSS3 (with animations)
-- JavaScript
-- [Particles.js](https://vincentgarreau.com/particles.js/) for interactive background
-- [Animate.css](https://animate.style/) for animations
-- [Font Awesome](https://fontawesome.com/) for icons
+```
+index.html   page content
+style.css    all styles
+main.js      simulation, command palette, scroll effects
+images/      project screenshots (webp) + og.png social preview
+favicon.svg
+```
 
-## Projects Showcased
+## Run locally
 
-1. **GREN** - Making Lifestyle Sustainable
-2. **Kaelix** - CLI Text Editor in Rust
-3. **SST Attendance System**
-4. **Minesweeper CLI**
-5. **Chess Game**
-6. **Peer-to-Peer ChatApp**
+```bash
+python3 -m http.server 8000   # then open http://localhost:8000
+```
 
-## Setup
+## Deploying changes
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Diwakar-Gupta/portfolio.git
+GitHub Pages lets browsers cache files for ~10 minutes. After editing `style.css` or `main.js`, bump the
+`?v=` value on both tags in `index.html` so visitors never get new HTML with an old stylesheet.
