@@ -29,3 +29,8 @@ favicon.svg
 ```bash
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
+
+## Deploying changes
+
+GitHub Pages lets browsers cache files for ~10 minutes. After editing `style.css` or `main.js`, bump the
+`?v=` value on both tags in `index.html` so visitors never get new HTML with an old stylesheet.

@@ -11,11 +11,12 @@
   const EMAIL = copyBtn ? copyBtn.dataset.email : '';
   const RESUME = 'https://drive.google.com/file/d/12HjAHrzkFlN9edmkt3uvvyck_C3hQrsW/view';
 
-  $('#year').textContent = new Date().getFullYear();
+  const yearEl = $('#year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   /* ── header + mobile nav ─────────────────────── */
   const header = $('#header');
-  const onScroll = () => header.classList.toggle('scrolled', scrollY > 24);
+  const onScroll = () => header?.classList.toggle('scrolled', scrollY > 24);
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
@@ -25,7 +26,7 @@
     burger.setAttribute('aria-expanded', String(open));
     links.classList.toggle('open', open);
   };
-  burger.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
+  burger?.addEventListener('click', () => setMenu(burger.getAttribute('aria-expanded') !== 'true'));
   $$('.nav-link').forEach(a => a.addEventListener('click', () => setMenu(false)));
 
   // active section highlight
@@ -221,10 +222,12 @@
 
   /* ── command palette ─────────────────────────── */
   const dlg = $('#palette');
+  if (!dlg || typeof dlg.showModal !== 'function') { $('#paletteBtn')?.remove(); return; }
   const input = $('#palInput');
   const list = $('#palList');
   const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
-  $('#kbdMod').textContent = isMac ? '⌘' : 'Ctrl';
+  const kbdMod = $('#kbdMod');
+  if (kbdMod) kbdMod.textContent = isMac ? '⌘' : 'Ctrl';
 
   const go = id => () => document.getElementById(id)?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
   const open = url => () => window.open(url, '_blank', 'noopener');
@@ -260,7 +263,7 @@
     input.value = ''; sel = 0; render();
     dlg.showModal(); input.focus();
   }
-  $('#paletteBtn').addEventListener('click', openPalette);
+  $('#paletteBtn')?.addEventListener('click', openPalette);
   input.addEventListener('input', () => { sel = 0; render(); });
   input.addEventListener('keydown', e => {
     const n = Math.max(shown.length, 1);
