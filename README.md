@@ -1,28 +1,39 @@
 # diwakar-gupta.github.io
 
-Personal portfolio of **Diwakar Gupta**, a backend & distributed-systems engineer.
+Personal portfolio of **Diwakar Gupta**, a backend and integrations engineer.
 Live at **https://diwakar-gupta.github.io/**
 
 ## What's on the page
 
-- **Hero with a live pipeline simulation:** an animated event-driven sync (Azure Functions → Service Bus → SuccessFactors / Darwinbox) with retries and a dead-letter queue, modelled on the systems I build at TurboHire.
-- **Impact strip:** 30× faster onboarding, 62% faster sync, 90% less manual effort, 685 problems served free.
-- **Case studies:** problem → what I built → outcome, each with a before/after visual.
-- **Open source:** Pepper (a DSA platform with a local judge, $0 hosting) and Kaelix (a Rust terminal editor on crates.io), plus smaller projects.
-- **Command palette:** press <kbd>Ctrl/⌘ K</kbd> or <kbd>/</kbd> to jump anywhere.
+One field of up to 18,000 particles runs behind the whole page. As you scroll, it reshapes itself for each project:
+
+| Section | Shape |
+|---|---|
+| Intro | A cube and a sphere passing data to each other |
+| Integration studio | Fields being mapped, plus a mapper you can try |
+| How I design backends | One hub and its connected services, plus a failure demo |
+| Sync pipeline | A funnel |
+| Pepper | A chilli |
+| Smaller projects | A chess pawn |
+| Experience | A landscape |
+| Contact | Two linked rings |
+
+Press <kbd>/</kbd> or <kbd>Ctrl/⌘ K</kbd> for the jump menu. The demos are simplified illustrations with made-up data. They contain no code or customer data from work.
 
 ## Stack
 
-Handwritten HTML, CSS and vanilla JS with no build step and no dependencies (only Google Fonts).
-Responsive down to 320px, keyboard-accessible, and respects `prefers-reduced-motion`.
+Handwritten HTML, CSS, vanilla JS and raw WebGL. No build step and no dependencies (only Google Fonts).
+Without WebGL the page still reads normally, and `prefers-reduced-motion` stops the idle movement.
 
 ```
 index.html   page content
 style.css    all styles
-main.js      simulation, command palette, scroll effects
-images/      project screenshots (webp) + og.png social preview
+main.js      field mapper, request demo, jump menu, particle field
+images/      og.png social preview
 favicon.svg
 ```
+
+To add a scene, add a shape and its colours in `main.js`, then put `data-shape="name"` on a section.
 
 ## Run locally
 

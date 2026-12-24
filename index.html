@@ -2,24 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diwakar Gupta — Backend &amp; Distributed Systems Engineer</title>
-  <meta name="description" content="Diwakar Gupta is a software engineer who builds event-driven backends and enterprise integrations. He turned month-long SAP SuccessFactors &amp; Darwinbox onboarding into a 1–2 day setup." />
-  <meta name="theme-color" content="#08080d" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Diwakar Gupta, backend and integrations engineer</title>
+  <meta name="description" content="Diwakar Gupta is a backend engineer who designs and builds integrations, reliable event-driven systems and the tools around them, from requirements to production." />
+  <meta name="theme-color" content="#0a0911" />
   <link rel="canonical" href="https://diwakar-gupta.github.io/" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://diwakar-gupta.github.io/" />
-  <meta property="og:title" content="Diwakar Gupta — Backend &amp; Distributed Systems Engineer" />
-  <meta property="og:description" content="Event-driven backends and enterprise integrations. 30× faster client onboarding, 62% faster sync pipelines, and open-source tools people use." />
-  <meta property="og:image" content="https://diwakar-gupta.github.io/images/og.png" />
+  <meta property="og:title" content="Diwakar Gupta, backend and integrations engineer" />
+  <meta property="og:description" content="I make stubborn systems talk to each other. Integration platforms, designed and built from requirements to production." />
+  <meta property="og:image" content="https://diwakar-gupta.github.io/images/og.png?v=3" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=2026.12.03" />
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=2026.12.25c" />
 
   <script type="application/ld+json">
   {
@@ -35,395 +35,154 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow" aria-hidden="true"></div>
+  <canvas id="field" aria-hidden="true"></canvas>
 
-  <!-- ───────────── NAV ───────────── -->
-  <header class="header" id="header">
-    <nav class="nav container" aria-label="Primary">
-      <a href="#top" class="logo" aria-label="Diwakar Gupta, home"><span class="logo-mark">dg</span><span class="logo-cursor">_</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#work" class="nav-link">Work</a></li>
-        <li><a href="#projects" class="nav-link">Open source</a></li>
-        <li><a href="#experience" class="nav-link">Experience</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
-      <div class="nav-actions">
-        <button class="kbd-btn" id="paletteBtn" type="button" aria-label="Open command palette">
-          <span class="kbd-key" id="kbdMod">Ctrl</span><span class="kbd-key">K</span>
-        </button>
-        <a class="btn btn-sm btn-outline" href="https://drive.google.com/file/d/12HjAHrzkFlN9edmkt3uvvyck_C3hQrsW/view" target="_blank" rel="noopener">Résumé ↗</a>
-        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
-      </div>
+  <header class="nav">
+    <a href="#top" class="name">Diwakar Gupta</a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#open-source">Open source</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <button class="jump" id="paletteBtn" type="button">Jump to <kbd>/</kbd></button>
+    <a class="btn small" href="https://drive.google.com/file/d/12HjAHrzkFlN9edmkt3uvvyck_C3hQrsW/view" target="_blank" rel="noopener">Résumé</a>
   </header>
 
   <main id="main">
-  <!-- ───────────── HERO ───────────── -->
-  <section class="hero" id="top">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="status"><span class="pulse"></span>Software Engineer at TurboHire · open to new roles</p>
-        <h1 class="hero-title">
-          I build backends that turn <span class="strike">months</span> of work into <span class="hl">days</span>.
-        </h1>
-        <p class="hero-lede">
-          I'm <strong>Diwakar Gupta</strong>, a backend engineer with 4+ years of experience. I design event-driven systems, enterprise
-          integrations and the tooling around them. My integration platform cut SAP SuccessFactors &amp; Darwinbox
-          onboarding from <em>over a month</em> to <em>one or two days</em>.
-        </p>
-        <div class="hero-cta">
-          <a href="#work" class="btn btn-primary">See the work <span aria-hidden="true">→</span></a>
-          <a href="mailto:diwakargupta815@gmail.com" class="btn btn-ghost">diwakargupta815@gmail.com</a>
+    <section class="scene hero" id="top" data-shape="talk">
+      <div class="copy">
+        <h1>I make stubborn systems talk to each other.</h1>
+        <p>I'm Diwakar, a software engineer at TurboHire. I take integration products from a rough idea to running software: requirements, design, backend and the screens people use.</p>
+        <p class="actions"><a class="btn" href="#work">See the work</a><a class="btn line" href="mailto:diwakargupta815@gmail.com">Email me</a></p>
+      </div>
+    </section>
+
+    <section class="scene" id="work" data-shape="mapping" data-x="1">
+      <div class="copy">
+        <p class="where">No-code integration studio, in production at TurboHire</p>
+        <h2>A month of custom code, now a form.</h2>
+        <p>Every enterprise client runs its HR system differently, so each one used to need custom engineering. I designed the product flow end to end, then built the backend and the frontend that turned that work into configuration.</p>
+        <dl class="facts"><div><dt>30×</dt><dd>faster client onboarding</dd></div><div><dt>1–2</dt><dd>days to set up a client, down from over a month</dd></div></dl>
+      </div>
+    </section>
+    <section class="below" data-shape="mapping" data-x="1" data-a=".16">
+      <div class="demo mapper">
+        <div class="form">
+          <h3>Try it: map one new hire</h3>
+          <fieldset class="tabs" id="system">
+            <legend>Send to</legend>
+            <label><input type="radio" name="sys" value="sf" checked /><span>SuccessFactors</span></label>
+            <label><input type="radio" name="sys" value="db" /><span>Darwinbox</span></label>
+            <label><input type="radio" name="sys" value="wd" /><span>Workday</span></label>
+          </fieldset>
+          <div id="maps"></div>
         </div>
-        <ul class="hero-stack" aria-label="Core stack">
-          <li>C#</li><li>Java</li><li>Python</li><li>Rust</li><li>Azure</li><li>Service Bus</li><li>Spring Boot</li><li>Django</li>
+        <div class="output">
+          <p class="verdict" id="verdict" aria-live="polite"></p>
+          <pre id="payload" tabindex="0" aria-label="Generated payload"></pre>
+          <p class="small-note">A simplified demo with a made-up candidate.</p>
+        </div>
+      </div>
+      <div class="notes">
+        <p><b>Product thinking.</b> I worked out what people needed to set up, in what order, before writing any code.</p>
+        <p><b>Data mapping.</b> Different fields, formats and codes on each side, checked before anything is sent.</p>
+        <p><b>Built with</b> C#, Azure Functions, SQL, React and TypeScript.</p>
+      </div>
+    </section>
+
+    <section class="scene right" id="systems" data-shape="hub" data-x="-1">
+      <div class="copy">
+        <p class="where">How I design backends</p>
+        <h2>Built for the day things break.</h2>
+        <p>Any system that depends on others will meet timeouts, duplicates and outages. I plan for those first, then write the code. I'm happiest owning the whole path, from a rough idea and its requirements to the architecture, the API and running software.</p>
+        <ul class="list plain">
+          <li><b>API design</b><span>Clear contracts, webhooks, safe retries</span></li>
+          <li><b>Data safety</b><span>Tenant isolation, transactions, audit trails</span></li>
+          <li><b>Operations</b><span>Queues, rate limits, metrics and alerts</span></li>
         </ul>
       </div>
-
-      <!-- Live pipeline simulation -->
-      <figure class="pipe-card reveal" aria-label="Animated simulation of an event-driven sync pipeline with retries and a dead-letter queue">
-        <div class="pipe-head">
-          <span class="dots"><i></i><i></i><i></i></span>
-          <span class="pipe-title">integration-sync <span class="muted">· live simulation</span></span>
-          <span class="live"><span class="pulse"></span>running</span>
+    </section>
+    <section class="below" data-shape="hub" data-x="-1" data-a=".16">
+      <div class="demo flow">
+        <div class="ask">
+          <h3>Try it: a shop charges a customer's card. Pick a day:</h3>
+          <div class="days" id="days"></div>
         </div>
-        <svg class="pipe-svg" viewBox="0 48 560 272" role="img" aria-hidden="true">
-          <defs>
-            <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="var(--line)"/><stop offset="1" stop-color="var(--line-2)"/></linearGradient>
-          </defs>
-          <g class="edges">
-            <path id="p-in"   d="M108,160 L158,160"/>
-            <path id="p-fn"   d="M272,160 L318,160"/>
-            <path id="p-sf"   d="M422,160 C442,160 438,80 458,80"/>
-            <path id="p-db"   d="M422,160 C442,160 438,240 458,240"/>
-            <path id="p-retry" class="dashed" d="M396,140 C396,86 344,86 344,140"/>
-            <path id="p-dlq"  class="dashed" d="M370,180 L370,268"/>
-          </g>
-          <text class="edge-label" x="370" y="80" text-anchor="middle">retry · backoff</text>
-          <text class="edge-label" x="380" y="230">poison</text>
-
-          <g class="node" transform="translate(8,138)"><rect width="100" height="44" rx="8"/><text x="50" y="20">ATS events</text><text class="sub" x="50" y="34">candidates · jobs</text></g>
-          <g class="node node-accent" transform="translate(158,138)"><rect width="114" height="44" rx="8"/><text x="57" y="20">Azure Functions</text><text class="sub" x="57" y="34">no-code mappings</text></g>
-          <g class="node node-accent" transform="translate(318,138)"><rect width="104" height="44" rx="8"/><text x="52" y="20">Service Bus</text><text class="sub" x="52" y="34">topics · sessions</text></g>
-          <g class="node node-ok" transform="translate(458,58)"><rect width="96" height="44" rx="8"/><text x="48" y="20">SuccessFactors</text><text class="sub" x="48" y="34">SAP HCM</text></g>
-          <g class="node node-ok" transform="translate(458,218)"><rect width="96" height="44" rx="8"/><text x="48" y="20">Darwinbox</text><text class="sub" x="48" y="34">HRMS</text></g>
-          <g class="node node-bad" transform="translate(318,268)"><rect width="104" height="44" rx="8"/><text x="52" y="20">Dead-letter</text><text class="sub" x="52" y="34">grouped errors</text></g>
-          <g id="packets"></g>
-        </svg>
-        <div class="pipe-stats">
-          <div><span class="k">synced</span><span class="v ok" id="sSynced">0</span></div>
-          <div><span class="k">retried</span><span class="v warn" id="sRetried">0</span></div>
-          <div><span class="k">dead-lettered</span><span class="v bad" id="sDlq">0</span></div>
-          <div><span class="k">data lost</span><span class="v">0</span></div>
-        </div>
-        <ol class="pipe-log" id="pipeLog" aria-live="off"></ol>
-        <figcaption class="pipe-cap">An illustration of the kind of system I build. The real one runs in production at TurboHire.</figcaption>
-      </figure>
-    </div>
-
-    <!-- Impact strip -->
-    <div class="container">
-      <dl class="impact reveal">
-        <div class="impact-item"><dt><span class="count" data-to="30">30</span><span class="unit">×</span></dt><dd>faster enterprise client onboarding</dd></div>
-        <div class="impact-item"><dt><span class="count" data-to="62">62</span><span class="unit">%</span></dt><dd>faster bulk-sync processing</dd></div>
-        <div class="impact-item"><dt><span class="count" data-to="90">90</span><span class="unit">%</span></dt><dd>less manual effort with EduMark</dd></div>
-        <div class="impact-item"><dt><span class="count" data-to="685">685</span></dt><dd>DSA problems kept online for free with Pepper</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <!-- ───────────── SELECTED WORK ───────────── -->
-  <section class="section" id="work">
-    <div class="container">
-      <header class="sec-head reveal">
-        <p class="eyebrow"><span>01</span> Selected work</p>
-        <h2 class="sec-title">Problems worth solving,<br />and what changed after.</h2>
-      </header>
-
-      <article class="case reveal">
-        <div class="case-body">
-          <p class="case-meta">TurboHire · 2024–present</p>
-          <h3 class="case-title">A no-code integration platform for enterprise HR systems</h3>
-          <dl class="case-story">
-            <div><dt>Problem</dt><dd>Every new enterprise client on SAP SuccessFactors or Darwinbox needed weeks of custom engineering before data could flow. Onboarding took more than a month and depended on developers.</dd></div>
-            <div><dt>What I built</dt><dd>I designed and built a configurable integration layer on Azure Functions with live SignalR feedback. Field mappings, transforms and sync rules became configuration, not code, so implementation teams could onboard clients on their own.</dd></div>
-            <div><dt>Outcome</dt><dd>Onboarding went from <strong>1+ month to 1–2 days</strong>, and engineering stopped being the bottleneck for every new client.</dd></div>
-          </dl>
-          <ul class="tags"><li>Azure Functions</li><li>SignalR</li><li>C#</li><li>SAP SuccessFactors</li><li>Darwinbox</li></ul>
-        </div>
-        <div class="case-visual">
-          <div class="ba">
-            <div class="ba-row"><span class="ba-label">Before</span><div class="ba-bar ba-before"><span>30+ days</span></div></div>
-            <div class="ba-row"><span class="ba-label">After</span><div class="ba-bar ba-after"><span>1–2 days</span></div></div>
-          </div>
-          <p class="big-num">30<span>×</span></p>
-          <p class="big-cap">faster time-to-live for new enterprise clients</p>
-        </div>
-      </article>
-
-      <article class="case case-flip reveal">
-        <div class="case-body">
-          <p class="case-meta">TurboHire · 2024–present</p>
-          <h3 class="case-title">Reliable sync at scale, and errors customers can fix themselves</h3>
-          <dl class="case-story">
-            <div><dt>Problem</dt><dd>High-volume bulk syncs were slow, transient failures could drop data, and customers got one email per failed record. Identical errors flooded inboxes and support queues.</dd></div>
-            <div><dt>What I built</dt><dd>I built an event-driven pipeline on Azure Service Bus with retry policies and dead-letter handling, then profiled and tuned the bulk path. I also wrote an error normaliser that groups semantically identical failures across clients, added a self-service failure dashboard, and set alerts to fire only for new or recurring errors.</dd></div>
-            <div><dt>Outcome</dt><dd><strong>62% faster</strong> processing, <strong>38% more throughput</strong>, no more data-loss incidents, and alerts people actually read.</dd></div>
-          </dl>
-          <ul class="tags"><li>Azure Service Bus</li><li>Dead-letter queues</li><li>Retry policies</li><li>Observability</li></ul>
-        </div>
-        <div class="case-visual">
-          <div class="stat-trio">
-            <div><p class="big-num">62<span>%</span></p><p class="big-cap">faster processing</p></div>
-            <div><p class="big-num">38<span>%</span></p><p class="big-cap">more throughput</p></div>
-            <div><p class="big-num">0</p><p class="big-cap">data-loss incidents</p></div>
-          </div>
-          <div class="alert-demo" aria-hidden="true">
-            <div class="alert-col">
-              <p class="alert-h">Before</p>
-              <span class="mail"></span><span class="mail"></span><span class="mail"></span><span class="mail"></span><span class="mail"></span><span class="mail"></span><span class="mail"></span><span class="mail"></span>
-            </div>
-            <div class="alert-arrow">→</div>
-            <div class="alert-col">
-              <p class="alert-h">After</p>
-              <span class="mail mail-group">"Invalid location code" <b>×128</b></span>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="case reveal">
-        <div class="case-body">
-          <p class="case-meta">Scaler · 2022–2024</p>
-          <h3 class="case-title">EduMark: attendance that takes itself</h3>
-          <dl class="case-story">
-            <div><dt>Problem</dt><dd>Roll calls ate into every class, and manual records were slow and easy to game.</dd></div>
-            <div><dt>What I built</dt><dd>A full-stack platform (Django + React Native) that marks attendance automatically from Bluetooth Low Energy proximity and geolocation. It has real-time ingestion and CI/CD through GitHub Actions.</dd></div>
-            <div><dt>Outcome</dt><dd><strong>200+ daily users</strong> and <strong>90% less manual effort</strong>. Releases were faster and deployment errors dropped.</dd></div>
-          </dl>
-          <ul class="tags"><li>Django</li><li>React Native</li><li>BLE</li><li>Geolocation</li><li>GitHub Actions</li></ul>
-          <a class="link-arrow" href="https://github.com/sst-product-team/attendance-app" target="_blank" rel="noopener">Source on GitHub ↗</a>
-        </div>
-        <div class="case-visual">
-          <div class="ble" aria-hidden="true">
-            <span class="ble-ring"></span><span class="ble-ring"></span><span class="ble-ring"></span>
-            <span class="ble-core">BLE</span>
-            <span class="ble-dot" style="--x:18%;--y:30%"></span><span class="ble-dot" style="--x:74%;--y:22%"></span>
-            <span class="ble-dot" style="--x:80%;--y:70%"></span><span class="ble-dot" style="--x:26%;--y:76%"></span>
-            <span class="ble-dot" style="--x:52%;--y:12%"></span>
-          </div>
-          <div class="stat-duo">
-            <div><p class="big-num">200<span>+</span></p><p class="big-cap">daily users</p></div>
-            <div><p class="big-num">90<span>%</span></p><p class="big-cap">less manual effort</p></div>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- ───────────── OPEN SOURCE ───────────── -->
-  <section class="section" id="projects">
-    <div class="container">
-      <header class="sec-head reveal">
-        <p class="eyebrow"><span>02</span> Open source &amp; side projects</p>
-        <h2 class="sec-title">Things I build because<br />I want them to exist.</h2>
-      </header>
-
-      <!-- Pepper flagship -->
-      <article class="flagship reveal">
-        <div class="flag-copy">
-          <p class="case-meta">Flagship · React · Python · GitHub Actions</p>
-          <h3 class="flag-title">Pepper</h3>
-          <p class="flag-tag">I brought a shut-down DSA course back online, and it costs nothing to run.</p>
-          <p class="flag-desc">
-            When Pepcoding went offline, its full data structures &amp; algorithms curriculum went with it. I rebuilt it from the
-            Wayback Machine as a static site with videos, notes and a judge. Python and JavaScript run in the browser
-            (Pyodide / Web Workers). Java, C++ and C run on a small local judge that the site finds automatically. No servers, no bill.
-          </p>
-          <ul class="flag-stats">
-            <li><b>685</b><span>problems</span></li>
-            <li><b>5</b><span>languages</span></li>
-            <li><b>$0</b><span>hosting cost</span></li>
-          </ul>
-          <div class="flag-actions">
-            <a href="https://diwakar-gupta.github.io/pepper/" target="_blank" rel="noopener" class="btn btn-primary">Open Pepper ↗</a>
-            <a href="https://github.com/Diwakar-Gupta/pepper" target="_blank" rel="noopener" class="btn btn-ghost">Source</a>
-          </div>
-        </div>
-        <div class="flag-visual">
-          <div class="shot"><img src="images/IMG_0087.jpeg" width="1400" height="682" alt="Pepper problem page with a code editor and test results" loading="lazy" /></div>
-          <div class="arch" aria-label="Architecture: React site on GitHub Pages calls a local judge on 127.0.0.1">
-            <span class="arch-node">React site<small>GitHub Pages</small></span>
-            <span class="arch-edge">fetch → 127.0.0.1<small>verdicts ←</small></span>
-            <span class="arch-node">pepper_judge.py<small>your machine</small></span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Kaelix flagship -->
-      <article class="flagship flagship-flip reveal">
-        <div class="flag-copy">
-          <p class="case-meta">Rust · Termion · published on crates.io</p>
-          <h3 class="flag-title">Kaelix</h3>
-          <p class="flag-tag">A multi-tab terminal text editor written from scratch in Rust.</p>
-          <p class="flag-desc">
-            A lightweight, fast editor for the command line, with its own buffer model, tabbed documents and keyboard-driven
-            controls, built on raw terminal I/O. It's published as a crate, so anyone with Rust can install it in one command.
-          </p>
-          <ul class="flag-stats">
-            <li><b>100+</b><span>GitHub stars</span></li>
-            <li><b>1</b><span>command to install</span></li>
-            <li><b>MIT</b><span>licensed</span></li>
-          </ul>
-          <div class="flag-actions">
-            <a href="https://crates.io/crates/kaelix" target="_blank" rel="noopener" class="btn btn-primary">crates.io ↗</a>
-            <a href="https://github.com/Diwakar-Gupta/kaelix" target="_blank" rel="noopener" class="btn btn-ghost">Source</a>
-          </div>
-        </div>
-        <div class="flag-visual">
-          <div class="term" aria-label="Terminal showing Kaelix being installed and run">
-            <div class="term-bar"><span class="dots"><i></i><i></i><i></i></span><span>~/code</span></div>
-            <div class="term-body">
-              <p><span class="p">$</span> cargo install kaelix</p>
-              <p class="muted">   Installed package `kaelix` (executable `kaelix`)</p>
-              <p><span class="p">$</span> kaelix main.rs</p>
-              <div class="kx">
-                <div class="kx-tabs"><span class="on">main.rs</span><span>notes.md</span><span>todo.txt</span></div>
-                <pre class="kx-code"><span class="ln">1</span> <span class="kw">fn</span> <span class="fn">main</span>() {
-<span class="ln">2</span>     <span class="kw">let</span> editor = Editor::<span class="fn">new</span>();
-<span class="ln">3</span>     editor.<span class="fn">run</span>()<span class="kw">?</span>;<span class="caret"></span>
-<span class="ln">4</span> }</pre>
-                <div class="kx-status"><span>^S save</span><span>^N new</span><span>^K/^L tabs</span><span>^Q quit</span></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- Smaller projects -->
-      <div class="mini-grid">
-        <a class="mini reveal" href="https://diwakar-gupta.github.io/Chess/" target="_blank" rel="noopener">
-          <div class="mini-img"><img src="images/chess.webp" width="900" height="483" alt="Chess board in the browser" loading="lazy" /></div>
-          <div class="mini-body">
-            <h3>Chess <span class="badge">Live ↗</span></h3>
-            <p>A full chess game in React that enforces the standard rules, with a clean board UI.</p>
-            <ul class="tags tags-sm"><li>React</li><li>Game logic</li></ul>
-          </div>
-        </a>
-        <a class="mini reveal" href="https://diwakar-gupta.github.io/ludo/" target="_blank" rel="noopener">
-          <div class="mini-img"><img src="images/ludo.webp" width="600" height="596" alt="Ludo board" loading="lazy" /></div>
-          <div class="mini-body">
-            <h3>Ludo <span class="badge">Live ↗</span></h3>
-            <p>The classic board game with smooth animations and a single-player mode against the computer.</p>
-            <ul class="tags tags-sm"><li>React</li><li>Animation</li></ul>
-          </div>
-        </a>
-        <a class="mini reveal" href="https://github.com/Diwakar-Gupta/Gren" target="_blank" rel="noopener">
-          <div class="mini-img"><img src="images/gren.webp" width="525" height="612" alt="GREN: footprints made of grass" loading="lazy" /></div>
-          <div class="mini-body">
-            <h3>GREN <span class="badge">Source ↗</span></h3>
-            <p>A browser extension that shows a product's carbon footprint while you shop and suggests greener alternatives. It recognises products with an Xception CNN.</p>
-            <ul class="tags tags-sm"><li>Python</li><li>Flask</li><li>Deep learning</li></ul>
-          </div>
-        </a>
-        <a class="mini reveal" href="https://github.com/Diwakar-Gupta/minesweeper" target="_blank" rel="noopener">
-          <div class="mini-img mini-term" aria-hidden="true">
-            <div class="ms" id="msGrid"></div>
-          </div>
-          <div class="mini-body">
-            <h3>Minesweeper CLI <span class="badge">Source ↗</span></h3>
-            <p>Classic Minesweeper for the terminal in Rust, played entirely from the keyboard.</p>
-            <ul class="tags tags-sm"><li>Rust</li><li>TUI</li></ul>
-          </div>
-        </a>
+        <ol id="steps" aria-live="polite"></ol>
+        <dl id="tally"></dl>
       </div>
-    </div>
-  </section>
-
-  <!-- ───────────── EXPERIENCE ───────────── -->
-  <section class="section" id="experience">
-    <div class="container">
-      <header class="sec-head reveal">
-        <p class="eyebrow"><span>03</span> Experience</p>
-        <h2 class="sec-title">Where I've shipped.</h2>
-      </header>
-
-      <ol class="timeline">
-        <li class="tl-item reveal">
-          <div class="tl-when">May 2024 — Present</div>
-          <div class="tl-what">
-            <h3>Software Engineer <span class="at">@ TurboHire</span></h3>
-            <p class="tl-sum">I own the integration and sync platform that connects TurboHire to enterprise HR systems.</p>
-            <ul>
-              <li>Architected a no-code integration platform for SAP SuccessFactors &amp; Darwinbox on Azure Functions + SignalR. Client onboarding went from 1+ month to <strong>1–2 days</strong>.</li>
-              <li>Built an event-driven sync pipeline on Azure Service Bus with retry policies and dead-letter handling, which ended data-loss incidents.</li>
-              <li>Optimised the bulk-sync pipeline for <strong>62% faster processing</strong> and <strong>38% higher throughput</strong> on high-volume enterprise workloads.</li>
-              <li>Shipped a self-service failure dashboard, an error normaliser that groups semantically identical failures, and alerting that fires only on new or recurring errors.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="tl-item reveal">
-          <div class="tl-when">Aug 2022 — May 2024</div>
-          <div class="tl-what">
-            <h3>Software Engineer <span class="at">@ Scaler</span></h3>
-            <p class="tl-sum">I shipped student-facing products end to end and led an engineering team.</p>
-            <ul>
-              <li>Built EduMark, a BLE + geolocation attendance platform with 200+ daily users that cut <strong>90% of manual effort</strong>.</li>
-              <li>Set up real-time data ingestion and CI/CD with GitHub Actions + Render, which reduced deployment errors and sped up releases.</li>
-              <li><strong>Led a team of 5 engineers</strong> that designed and shipped a book-sharing app (Spring Boot, Android, PostgreSQL) from idea to production, on schedule.</li>
-              <li>Built a Chrome extension for <em>bhashini.gov.in</em> that translates web pages into Indian regional languages instantly through REST APIs. It's in use in production.</li>
-            </ul>
-          </div>
-        </li>
-      </ol>
-
-      <div class="toolkit reveal">
-        <div class="tk-col"><h4>Languages</h4><p>C# · Java · Python · Rust · SQL · JavaScript</p></div>
-        <div class="tk-col"><h4>Backend</h4><p>Azure Functions · Spring Boot · Django · Flask · SignalR · REST</p></div>
-        <div class="tk-col"><h4>Distributed systems</h4><p>Azure Service Bus · event-driven design · retries &amp; DLQs · idempotent sync</p></div>
-        <div class="tk-col"><h4>Data &amp; delivery</h4><p>PostgreSQL · MS-SQL · GitHub Actions · React · React Native</p></div>
+      <div class="notes">
+        <p><b>Why a shop?</b> It's a textbook example, and the same thinking applies to any service that calls another one.</p>
+        <p><b>The rule underneath.</b> Retry only when you know nothing happened. Otherwise, find out first.</p>
+        <p><b>Tools I use</b> Go, C#, PostgreSQL, message queues, Docker, Prometheus and Grafana.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ───────────── CONTACT ───────────── -->
-  <section class="section contact" id="contact">
-    <div class="container contact-inner reveal">
-      <p class="eyebrow"><span>04</span> Contact</p>
-      <h2 class="contact-title">Have a hard backend problem?<br /><span class="hl">Let's talk.</span></h2>
-      <p class="contact-sub">I'm open to backend and distributed-systems roles, and to engineering problems with real scale behind them. I reply quickly.</p>
-      <div class="contact-actions">
-        <a href="mailto:diwakargupta815@gmail.com" class="btn btn-primary btn-lg">Email me ↗</a>
-        <button type="button" class="btn btn-ghost btn-lg" id="copyEmail" data-email="diwakargupta815@gmail.com">Copy address</button>
+    <section class="scene" id="sync" data-shape="funnel" data-x="1">
+      <div class="copy">
+        <p class="where">Sync pipeline, in production at TurboHire</p>
+        <h2>A flood of errors, funnelled into one alert.</h2>
+        <p>Bulk syncs were slow, a brief outage could drop data, and customers got an email for every failed record. I built an event-driven pipeline that retries what can recover, sets aside what can't, and groups failures that mean the same thing.</p>
+        <dl class="facts"><div><dt>62%</dt><dd>faster processing</dd></div><div><dt>38%</dt><dd>more throughput</dd></div></dl>
       </div>
-      <ul class="contact-links">
-        <li><a href="https://linkedin.com/in/diwakargupta0/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
-        <li><a href="https://github.com/Diwakar-Gupta" target="_blank" rel="noopener">GitHub ↗</a></li>
-        <li><a href="https://drive.google.com/file/d/12HjAHrzkFlN9edmkt3uvvyck_C3hQrsW/view" target="_blank" rel="noopener">Résumé ↗</a></li>
-      </ul>
-    </div>
-  </section>
+    </section>
+
+    <section class="scene right" id="open-source" data-shape="pepper" data-x="-1">
+      <div class="copy">
+        <p class="where">Pepper, open source</p>
+        <h2>Practise coding, with nothing to pay.</h2>
+        <p>Pepper is a place to practise data structures and algorithms. Python and JavaScript run right in the browser. Java, C++ and C run through a small judge on your own machine, which the site finds by itself. With no servers to run, there's no bill.</p>
+        <dl class="facts"><div><dt>5</dt><dd>languages supported</dd></div><div><dt>$0</dt><dd>to keep online</dd></div></dl>
+        <p class="actions"><a class="btn" href="https://diwakar-gupta.github.io/pepper/" target="_blank" rel="noopener">Open Pepper</a><a class="btn line" href="https://github.com/Diwakar-Gupta/pepper" target="_blank" rel="noopener">Source</a></p>
+      </div>
+    </section>
+
+    <section class="scene" id="more" data-shape="pawn" data-x="1">
+      <div class="copy">
+        <h2>Smaller things, made for fun.</h2>
+        <ul class="list">
+          <li><a href="https://diwakar-gupta.github.io/Chess/" target="_blank" rel="noopener"><b>Chess</b><span>The full rules, playable in your browser</span></a></li>
+          <li><a href="https://diwakar-gupta.github.io/ludo/" target="_blank" rel="noopener"><b>Ludo</b><span>Animated, with a computer to beat</span></a></li>
+          <li><a href="https://crates.io/crates/kaelix" target="_blank" rel="noopener"><b>Kaelix</b><span>A tabbed terminal editor in Rust, on crates.io</span></a></li>
+          <li><a href="https://github.com/Diwakar-Gupta/minesweeper" target="_blank" rel="noopener"><b>Minesweeper</b><span>In the terminal, also in Rust</span></a></li>
+          <li><a href="https://github.com/Diwakar-Gupta/Gren" target="_blank" rel="noopener"><b>GREN</b><span>Shows a product's carbon footprint as you shop</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="scene exp" id="experience" data-shape="wave">
+      <div class="copy">
+        <h2>Four years of shipping.</h2>
+        <ol>
+          <li><p class="when">May 2024 to now</p><div><h3>Software Engineer, TurboHire</h3><p>I own the platform that connects TurboHire to enterprise HR systems, from product flow and architecture to backend and frontend.</p></div></li>
+          <li><p class="when">Aug 2022 to May 2024</p><div><h3>Software Engineer, Scaler</h3><p>I built <a href="https://github.com/sst-product-team/attendance-app" target="_blank" rel="noopener">EduMark</a>, a Bluetooth attendance app with over 200 daily users that cut 90% of the manual work. I led five engineers who shipped a book-sharing app, and built a translation extension for bhashini.gov.in.</p></div></li>
+        </ol>
+        <dl class="skills">
+          <div><dt>Backend</dt><dd>C#, Go, Java, Python, Rust, Azure Functions, Spring Boot, Django</dd></div>
+          <div><dt>Systems</dt><dd>Event-driven design, queues and retries, multi-tenant data, webhooks, PostgreSQL, SQL Server</dd></div>
+          <div><dt>Product</dt><dd>Requirements, user flows, API design, architecture documents</dd></div>
+          <div><dt>Frontend</dt><dd>Enough React and TypeScript to ship the whole product</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="scene contact" id="contact" data-shape="links">
+      <div class="copy">
+        <h2>Let's connect.</h2>
+        <p>I'm open to backend and platform roles, especially where someone has to work out what to build as well as build it.</p>
+        <p class="actions"><a class="btn" href="mailto:diwakargupta815@gmail.com">diwakargupta815@gmail.com</a><button type="button" class="btn line" id="copyEmail" data-email="diwakargupta815@gmail.com">Copy address</button></p>
+        <p class="links"><a href="https://linkedin.com/in/diwakargupta0/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Diwakar-Gupta" target="_blank" rel="noopener">GitHub</a><a href="https://drive.google.com/file/d/12HjAHrzkFlN9edmkt3uvvyck_C3hQrsW/view" target="_blank" rel="noopener">Résumé</a></p>
+        <p class="copyright">© <span id="year">2026</span> Diwakar Gupta</p>
+      </div>
+    </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© <span id="year">2026</span> Diwakar Gupta</span>
-      <span class="muted">Handwritten HTML, CSS &amp; JS. No frameworks. Press <kbd>/</kbd> to navigate.</span>
-    </div>
-  </footer>
-
-  <!-- Command palette -->
-  <dialog class="palette" id="palette" aria-label="Command palette">
-    <div class="pal-box">
-      <input class="pal-input" id="palInput" type="text" placeholder="Jump to a section, open a project, copy email…" autocomplete="off" spellcheck="false" aria-label="Search commands" />
-      <ul class="pal-list" id="palList" role="listbox"></ul>
-      <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span><span><kbd>esc</kbd> close</span></div>
-    </div>
+  <dialog id="palette" aria-label="Jump to">
+    <input id="palInput" type="text" placeholder="Jump to a section or project" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="palList" />
+    <ul id="palList" role="listbox"></ul>
   </dialog>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="main.js?v=2026.12.03"></script>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="main.js?v=2026.12.25c"></script>
 </body>
 </html>
