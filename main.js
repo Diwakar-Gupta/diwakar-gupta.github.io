@@ -233,9 +233,11 @@
   const open = url => () => window.open(url, '_blank', 'noopener');
   const CMDS = [
     { label: 'Selected work', grp: 'Section', run: go('work') },
+    { label: 'System design', grp: 'Section', run: go('design') },
     { label: 'Open source & projects', grp: 'Section', run: go('projects') },
     { label: 'Experience', grp: 'Section', run: go('experience') },
     { label: 'Contact', grp: 'Section', run: go('contact') },
+    { label: 'Switch to the new view', grp: 'Action', run: () => { location.href = 'particles/'; } },
     { label: 'Copy email address', grp: 'Action', run: copyEmail },
     { label: 'Send an email', grp: 'Action', run: mailto },
     { label: 'Open résumé', grp: 'Link', run: open(RESUME) },
