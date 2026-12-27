@@ -3,23 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Diwakar Gupta — Backend &amp; Distributed Systems Engineer</title>
-  <meta name="description" content="Diwakar Gupta is a software engineer who builds event-driven backends and enterprise integrations. He turned month-long SAP SuccessFactors &amp; Darwinbox onboarding into a 1–2 day setup." />
+  <title>Diwakar Gupta, software engineer: backends and system design</title>
+  <meta name="description" content="Diwakar Gupta is a software engineer who designs event-driven systems and builds the backends, tools and products around them." />
   <meta name="theme-color" content="#08080d" />
   <link rel="canonical" href="https://diwakar-gupta.github.io/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://diwakar-gupta.github.io/" />
-  <meta property="og:title" content="Diwakar Gupta — Backend &amp; Distributed Systems Engineer" />
-  <meta property="og:description" content="Event-driven backends and enterprise integrations. 30× faster client onboarding, 62% faster sync pipelines, and open-source tools people use." />
-  <meta property="og:image" content="https://diwakar-gupta.github.io/images/og.png" />
+  <meta property="og:title" content="Diwakar Gupta, software engineer: backends and system design" />
+  <meta property="og:description" content="Event-driven backends and enterprise integrations. System design, 30× faster client onboarding and 62% faster sync pipelines." />
+  <meta property="og:image" content="https://diwakar-gupta.github.io/images/og.png?v=4" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=2026.12.03" />
+  <link rel="stylesheet" href="style.css?v=2026.12.27" />
+  <link rel="stylesheet" href="system-design.css?v=2026.12.27" />
 
   <script type="application/ld+json">
   {
@@ -44,11 +45,13 @@
       <a href="#top" class="logo" aria-label="Diwakar Gupta, home"><span class="logo-mark">dg</span><span class="logo-cursor">_</span></a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#design" class="nav-link">System design</a></li>
         <li><a href="#projects" class="nav-link">Open source</a></li>
         <li><a href="#experience" class="nav-link">Experience</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
       <div class="nav-actions">
+        <a class="btn btn-sm btn-view" href="particles/">New view</a>
         <button class="kbd-btn" id="paletteBtn" type="button" aria-label="Open command palette">
           <span class="kbd-key" id="kbdMod">Ctrl</span><span class="kbd-key">K</span>
         </button>
@@ -68,16 +71,16 @@
           I build backends that turn <span class="strike">months</span> of work into <span class="hl">days</span>.
         </h1>
         <p class="hero-lede">
-          I'm <strong>Diwakar Gupta</strong>, a backend engineer with 4+ years of experience. I design event-driven systems, enterprise
-          integrations and the tooling around them. My integration platform cut SAP SuccessFactors &amp; Darwinbox
+          I'm <strong>Diwakar Gupta</strong>, a software engineer with 4+ years of experience. I design the architecture, the queues and
+          the failure paths, then build the product on top, from requirements to the screens people use. My integration platform cut SAP SuccessFactors &amp; Darwinbox
           onboarding from <em>over a month</em> to <em>one or two days</em>.
         </p>
         <div class="hero-cta">
           <a href="#work" class="btn btn-primary">See the work <span aria-hidden="true">→</span></a>
-          <a href="mailto:diwakargupta815@gmail.com" class="btn btn-ghost">diwakargupta815@gmail.com</a>
+          <a href="particles/" class="btn btn-ghost">Try the new view ✦</a>
         </div>
         <ul class="hero-stack" aria-label="Core stack">
-          <li>C#</li><li>Java</li><li>Python</li><li>Rust</li><li>Azure</li><li>Service Bus</li><li>Spring Boot</li><li>Django</li>
+          <li>C#</li><li>Go</li><li>Java</li><li>Python</li><li>Rust</li><li>Azure</li><li>Service Bus</li><li>PostgreSQL</li><li>Spring Boot</li><li>Django</li>
         </ul>
       </div>
 
@@ -128,7 +131,7 @@
         <div class="impact-item"><dt><span class="count" data-to="30">30</span><span class="unit">×</span></dt><dd>faster enterprise client onboarding</dd></div>
         <div class="impact-item"><dt><span class="count" data-to="62">62</span><span class="unit">%</span></dt><dd>faster bulk-sync processing</dd></div>
         <div class="impact-item"><dt><span class="count" data-to="90">90</span><span class="unit">%</span></dt><dd>less manual effort with EduMark</dd></div>
-        <div class="impact-item"><dt><span class="count" data-to="685">685</span></dt><dd>DSA problems kept online for free with Pepper</dd></div>
+        <div class="impact-item"><dt><span class="count" data-to="38">38</span><span class="unit">%</span></dt><dd>more throughput on high-volume workloads</dd></div>
       </dl>
     </div>
   </section>
@@ -146,11 +149,11 @@
           <p class="case-meta">TurboHire · 2024–present</p>
           <h3 class="case-title">A no-code integration platform for enterprise HR systems</h3>
           <dl class="case-story">
-            <div><dt>Problem</dt><dd>Every new enterprise client on SAP SuccessFactors or Darwinbox needed weeks of custom engineering before data could flow. Onboarding took more than a month and depended on developers.</dd></div>
-            <div><dt>What I built</dt><dd>I designed and built a configurable integration layer on Azure Functions with live SignalR feedback. Field mappings, transforms and sync rules became configuration, not code, so implementation teams could onboard clients on their own.</dd></div>
+            <div><dt>Problem</dt><dd>Every new enterprise client on SAP SuccessFactors or Darwinbox needed custom engineering before data could flow. Onboarding took more than a month and depended on developers.</dd></div>
+            <div><dt>What I built</dt><dd>I designed the product flow end to end: what gets set up, in what order, and how mistakes are caught early. Then I built the backend on Azure Functions and the frontend in React. Field mappings, transforms and sync rules became configuration, not code.</dd></div>
             <div><dt>Outcome</dt><dd>Onboarding went from <strong>1+ month to 1–2 days</strong>, and engineering stopped being the bottleneck for every new client.</dd></div>
           </dl>
-          <ul class="tags"><li>Azure Functions</li><li>SignalR</li><li>C#</li><li>SAP SuccessFactors</li><li>Darwinbox</li></ul>
+          <ul class="tags"><li>Product design</li><li>C#</li><li>Azure Functions</li><li>SignalR</li><li>React</li><li>SAP SuccessFactors</li><li>Darwinbox</li></ul>
         </div>
         <div class="case-visual">
           <div class="ba">
@@ -222,11 +225,24 @@
     </div>
   </section>
 
+  <!-- ───────────── SYSTEM DESIGN ───────────── -->
+  <section class="section" id="design">
+    <div class="container">
+      <header class="sec-head reveal">
+        <p class="eyebrow"><span>02</span> System design</p>
+        <h2 class="sec-title">Built for the day<br />things break.</h2>
+        <p class="sec-sub">Before I write code, I decide where work waits, what happens when it runs twice, and who finds out when it fails. Here is how I'd design an online shop's order flow. Pick any part to see why it's there.</p>
+      </header>
+      <div id="blueprint"></div>
+      <div id="failures"></div>
+    </div>
+  </section>
+
   <!-- ───────────── OPEN SOURCE ───────────── -->
   <section class="section" id="projects">
     <div class="container">
       <header class="sec-head reveal">
-        <p class="eyebrow"><span>02</span> Open source &amp; side projects</p>
+        <p class="eyebrow"><span>03</span> Open source &amp; side projects</p>
         <h2 class="sec-title">Things I build because<br />I want them to exist.</h2>
       </header>
 
@@ -235,15 +251,15 @@
         <div class="flag-copy">
           <p class="case-meta">Flagship · React · Python · GitHub Actions</p>
           <h3 class="flag-title">Pepper</h3>
-          <p class="flag-tag">I brought a shut-down DSA course back online, and it costs nothing to run.</p>
+          <p class="flag-tag">Practise coding, with nothing to pay.</p>
           <p class="flag-desc">
-            When Pepcoding went offline, its full data structures &amp; algorithms curriculum went with it. I rebuilt it from the
-            Wayback Machine as a static site with videos, notes and a judge. Python and JavaScript run in the browser
-            (Pyodide / Web Workers). Java, C++ and C run on a small local judge that the site finds automatically. No servers, no bill.
+            Pepper is a place to practise data structures and algorithms. Python and JavaScript run right in the browser
+            (Pyodide and Web Workers). Java, C++ and C run on a small judge on your own machine, which the site finds by
+            itself. With no servers to run, there's no bill.
           </p>
           <ul class="flag-stats">
-            <li><b>685</b><span>problems</span></li>
             <li><b>5</b><span>languages</span></li>
+            <li><b>0</b><span>servers</span></li>
             <li><b>$0</b><span>hosting cost</span></li>
           </ul>
           <div class="flag-actions">
@@ -252,7 +268,7 @@
           </div>
         </div>
         <div class="flag-visual">
-          <div class="shot"><img src="images/IMG_0087.jpeg" width="1400" height="682" alt="Pepper problem page with a code editor and test results" loading="lazy" /></div>
+          <div class="shot"><img src="images/pepper-editor.jpg" width="694" height="602" alt="Pepper's code editor with a Java program, custom input and its output" loading="lazy" /></div>
           <div class="arch" aria-label="Architecture: React site on GitHub Pages calls a local judge on 127.0.0.1">
             <span class="arch-node">React site<small>GitHub Pages</small></span>
             <span class="arch-edge">fetch → 127.0.0.1<small>verdicts ←</small></span>
@@ -272,7 +288,7 @@
             controls, built on raw terminal I/O. It's published as a crate, so anyone with Rust can install it in one command.
           </p>
           <ul class="flag-stats">
-            <li><b>100+</b><span>GitHub stars</span></li>
+            <li><b>2,600+</b><span>downloads</span></li>
             <li><b>1</b><span>command to install</span></li>
             <li><b>MIT</b><span>licensed</span></li>
           </ul>
@@ -345,7 +361,7 @@
   <section class="section" id="experience">
     <div class="container">
       <header class="sec-head reveal">
-        <p class="eyebrow"><span>03</span> Experience</p>
+        <p class="eyebrow"><span>04</span> Experience</p>
         <h2 class="sec-title">Where I've shipped.</h2>
       </header>
 
@@ -354,9 +370,9 @@
           <div class="tl-when">May 2024 — Present</div>
           <div class="tl-what">
             <h3>Software Engineer <span class="at">@ TurboHire</span></h3>
-            <p class="tl-sum">I own the integration and sync platform that connects TurboHire to enterprise HR systems.</p>
+            <p class="tl-sum">I own the platform that connects TurboHire to enterprise HR systems, from product flow and architecture to backend and frontend.</p>
             <ul>
-              <li>Architected a no-code integration platform for SAP SuccessFactors &amp; Darwinbox on Azure Functions + SignalR. Client onboarding went from 1+ month to <strong>1–2 days</strong>.</li>
+              <li>Designed and built a no-code integration platform for SAP SuccessFactors &amp; Darwinbox: the product flow, the backend and the frontend. Client onboarding went from 1+ month to <strong>1–2 days</strong>.</li>
               <li>Built an event-driven sync pipeline on Azure Service Bus with retry policies and dead-letter handling, which ended data-loss incidents.</li>
               <li>Optimised the bulk-sync pipeline for <strong>62% faster processing</strong> and <strong>38% higher throughput</strong> on high-volume enterprise workloads.</li>
               <li>Shipped a self-service failure dashboard, an error normaliser that groups semantically identical failures, and alerting that fires only on new or recurring errors.</li>
@@ -379,10 +395,10 @@
       </ol>
 
       <div class="toolkit reveal">
-        <div class="tk-col"><h4>Languages</h4><p>C# · Java · Python · Rust · SQL · JavaScript</p></div>
-        <div class="tk-col"><h4>Backend</h4><p>Azure Functions · Spring Boot · Django · Flask · SignalR · REST</p></div>
-        <div class="tk-col"><h4>Distributed systems</h4><p>Azure Service Bus · event-driven design · retries &amp; DLQs · idempotent sync</p></div>
-        <div class="tk-col"><h4>Data &amp; delivery</h4><p>PostgreSQL · MS-SQL · GitHub Actions · React · React Native</p></div>
+        <div class="tk-col"><h4>Languages</h4><p>C# · Go · Java · Python · Rust · SQL · JavaScript</p></div>
+        <div class="tk-col"><h4>Architecture</h4><p>Event-driven design · queues, retries &amp; DLQs · transactional outbox · multi-tenant data · API design</p></div>
+        <div class="tk-col"><h4>Backend &amp; data</h4><p>Azure Functions · Service Bus · Spring Boot · Django · SignalR · PostgreSQL · MS-SQL</p></div>
+        <div class="tk-col"><h4>Product &amp; delivery</h4><p>Requirements · user flows · React · TypeScript · Docker · GitHub Actions · Prometheus · Grafana</p></div>
       </div>
     </div>
   </section>
@@ -390,7 +406,7 @@
   <!-- ───────────── CONTACT ───────────── -->
   <section class="section contact" id="contact">
     <div class="container contact-inner reveal">
-      <p class="eyebrow"><span>04</span> Contact</p>
+      <p class="eyebrow"><span>05</span> Contact</p>
       <h2 class="contact-title">Have a hard backend problem?<br /><span class="hl">Let's talk.</span></h2>
       <p class="contact-sub">I'm open to backend and distributed-systems roles, and to engineering problems with real scale behind them. I reply quickly.</p>
       <div class="contact-actions">
@@ -424,6 +440,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="main.js?v=2026.12.03"></script>
+  <script src="system-design.js?v=2026.12.27"></script>
+  <script src="main.js?v=2026.12.27"></script>
 </body>
 </html>

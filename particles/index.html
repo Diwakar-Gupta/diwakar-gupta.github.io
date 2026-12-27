@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Diwakar Gupta, software engineer: backends and system design</title>
+  <meta name="description" content="Diwakar Gupta is a software engineer who designs event-driven systems and builds the backends, tools and products around them." />
+  <meta name="theme-color" content="#0a0911" />
+  <link rel="canonical" href="https://diwakar-gupta.github.io/" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://diwakar-gupta.github.io/particles/" />
+  <meta property="og:title" content="Diwakar Gupta, software engineer: backends and system design" />
+  <meta property="og:description" content="I have made stubborn systems talk to each other. System design, backends and the products around them." />
+  <meta property="og:image" content="https://diwakar-gupta.github.io/particles/og.png?v=4" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=2026.12.27" />
+  <link rel="stylesheet" href="../system-design.css?v=2026.12.27" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Diwakar Gupta",
+    "jobTitle": "Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "TurboHire" },
+    "url": "https://diwakar-gupta.github.io/",
+    "sameAs": ["https://github.com/Diwakar-Gupta", "https://linkedin.com/in/diwakargupta0/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="field" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a href="#top" class="name">Diwakar Gupta</a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#systems">System design</a>
+      <a href="#open-source">Open source</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="jump" id="paletteBtn" type="button">Jump to <kbd>/</kbd></button>
+    <a class="btn small line" href="../">Classic view</a>
+    <a class="btn small" href="https://drive.google.com/file/d/12HjAHrzkFlN9edmkt3uvvyck_C3hQrsW/view" target="_blank" rel="noopener">Résumé</a>
+  </header>
+
+  <main id="main">
+    <section class="scene hero" id="top" data-shape="talk">
+      <div class="copy">
+        <h1>I have made stubborn systems talk to each other.</h1>
+        <p>I'm Diwakar, a software engineer with over four years of experience. I design the architecture, the queues and the failure paths, then build the product on top, from requirements to the screens people use.</p>
+        <p class="actions"><a class="btn" href="#work">See the work</a><a class="btn line" href="mailto:diwakargupta815@gmail.com">Email me</a></p>
+      </div>
+    </section>
+
+    <section class="scene" id="work" data-shape="mapping" data-x="1">
+      <div class="copy">
+        <p class="where">No-code integration studio, in production at TurboHire</p>
+        <h2>A month of custom code, now a form.</h2>
+        <p>Every enterprise client runs its HR system differently, so each one used to need custom engineering. I designed the product flow end to end, then built the backend and the frontend that turned that work into configuration.</p>
+        <dl class="facts"><div><dt>30×</dt><dd>faster client onboarding</dd></div><div><dt>1–2</dt><dd>days to set up a client, down from over a month</dd></div></dl>
+      </div>
+    </section>
+    <section class="below" data-shape="mapping" data-x="1" data-a=".16">
+      <div class="demo mapper">
+        <div class="form">
+          <h3>Try it: map one new hire</h3>
+          <fieldset class="tabs" id="system">
+            <legend>Send to</legend>
+            <label><input type="radio" name="sys" value="sf" checked /><span>SuccessFactors</span></label>
+            <label><input type="radio" name="sys" value="db" /><span>Darwinbox</span></label>
+            <label><input type="radio" name="sys" value="wd" /><span>Workday</span></label>
+          </fieldset>
+          <div id="maps"></div>
+        </div>
+        <div class="output">
+          <p class="verdict" id="verdict" aria-live="polite"></p>
+          <pre id="payload" tabindex="0" aria-label="Generated payload"></pre>
+          <p class="small-note">A simplified demo with a made-up candidate.</p>
+        </div>
+      </div>
+      <div class="notes">
+        <p><b>Product thinking.</b> I worked out what people needed to set up, in what order, before writing any code.</p>
+        <p><b>Data mapping.</b> Different fields, formats and codes on each side, checked before anything is sent.</p>
+        <p><b>Built with</b> C#, Azure Functions, SQL, React and TypeScript.</p>
+      </div>
+    </section>
+
+    <section class="scene right" id="systems" data-shape="queue" data-x="-1">
+      <div class="copy">
+        <p class="where">System design</p>
+        <h2>Built for the day things break.</h2>
+        <p>Before I write code, I decide where work waits, what happens when it runs twice, and who finds out when it fails.</p>
+        <ul class="list plain">
+          <li><b>Flow</b><span>Event-driven design, queues, ordering, back-pressure</span></li>
+          <li><b>Failure</b><span>Retries, dead-letter queues, circuit breakers</span></li>
+          <li><b>Data</b><span>Outbox, tenant isolation, audit trails</span></li>
+          <li><b>Interfaces</b><span>Clear API contracts, signed webhooks</span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="below" id="blueprints" data-shape="queue" data-x="-1" data-a=".16">
+      <p class="lead">Here is how I'd design an online shop's order flow. Pick any part to see why it's there.</p>
+      <div id="blueprint"></div>
+      <div id="failures"></div>
+    </section>
+
+    <section class="scene" id="sync" data-shape="funnel" data-x="1">
+      <div class="copy">
+        <p class="where">Sync pipeline, in production at TurboHire</p>
+        <h2>A flood of errors, funnelled into one alert.</h2>
+        <p>Bulk syncs were slow, a brief outage could drop data, and customers got an email for every failed record. I built an event-driven pipeline that retries what can recover, sets aside what can't, and groups failures that mean the same thing.</p>
+        <dl class="facts"><div><dt>62%</dt><dd>faster processing</dd></div><div><dt>38%</dt><dd>more throughput</dd></div></dl>
+      </div>
+    </section>
+
+    <section class="scene right" id="edumark" data-shape="beacon" data-x="-1">
+      <div class="copy">
+        <p class="where">EduMark, built at Scaler</p>
+        <h2>Attendance that takes itself.</h2>
+        <p>Roll calls ate into every class, and paper records were easy to game. I built a full-stack platform that marks attendance from Bluetooth range and location, with real-time data and automated releases.</p>
+        <dl class="facts"><div><dt>200+</dt><dd>daily users</dd></div><div><dt>90%</dt><dd>less manual effort</dd></div></dl>
+        <p class="actions"><a class="btn line" href="https://github.com/sst-product-team/attendance-app" target="_blank" rel="noopener">Source</a></p>
+      </div>
+    </section>
+
+    <section class="scene" id="open-source" data-shape="pepper" data-x="1">
+      <div class="copy">
+        <p class="where">Pepper, open source</p>
+        <h2>Practise coding, with nothing to pay.</h2>
+        <p>Pepper is a place to practise data structures and algorithms. Python and JavaScript run right in the browser. Java, C++ and C run through a small judge on your own machine, which the site finds by itself. With no servers to run, there's no bill.</p>
+        <dl class="facts"><div><dt>5</dt><dd>languages supported</dd></div><div><dt>$0</dt><dd>to keep online</dd></div></dl>
+        <p class="actions"><a class="btn" href="https://diwakar-gupta.github.io/pepper/" target="_blank" rel="noopener">Open Pepper</a><a class="btn line" href="https://github.com/Diwakar-Gupta/pepper" target="_blank" rel="noopener">Source</a></p>
+      </div>
+    </section>
+
+    <section class="scene right" id="more" data-shape="pawn" data-x="-1">
+      <div class="copy">
+        <h2>Smaller things, made for fun.</h2>
+        <ul class="list">
+          <li><a href="https://diwakar-gupta.github.io/Chess/" target="_blank" rel="noopener"><b>Chess</b><span>The full rules, playable in your browser</span></a></li>
+          <li><a href="https://diwakar-gupta.github.io/ludo/" target="_blank" rel="noopener"><b>Ludo</b><span>Animated, with a computer to beat</span></a></li>
+          <li><a href="https://crates.io/crates/kaelix" target="_blank" rel="noopener"><b>Kaelix</b><span>A tabbed terminal editor in Rust, on crates.io</span></a></li>
+          <li><a href="https://github.com/Diwakar-Gupta/minesweeper" target="_blank" rel="noopener"><b>Minesweeper</b><span>In the terminal, also in Rust</span></a></li>
+          <li><a href="https://github.com/Diwakar-Gupta/Gren" target="_blank" rel="noopener"><b>GREN</b><span>Shows a product's carbon footprint as you shop</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="scene exp" id="experience" data-shape="wave">
+      <div class="copy">
+        <h2>Four years of shipping.</h2>
+        <ol>
+          <li><p class="when">May 2024 to now</p><div><h3>Software Engineer, TurboHire</h3><p>I own the platform that connects TurboHire to enterprise HR systems, from product flow and architecture to backend and frontend.</p></div></li>
+          <li><p class="when">Aug 2022 to May 2024</p><div><h3>Software Engineer, Scaler</h3><p>I built EduMark and its release pipeline. I led five engineers who shipped a book-sharing app, and built a translation extension for bhashini.gov.in.</p></div></li>
+        </ol>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>C#, Go, Java, Python, Rust, SQL, JavaScript</dd></div>
+          <div><dt>Architecture</dt><dd>Event-driven design, queues, retries and DLQs, transactional outbox, multi-tenant data, API design</dd></div>
+          <div><dt>Backend and data</dt><dd>Azure Functions, Service Bus, Spring Boot, Django, SignalR, PostgreSQL, SQL Server</dd></div>
+          <div><dt>Product and delivery</dt><dd>Requirements, user flows, React, TypeScript, Docker, GitHub Actions, Prometheus, Grafana</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="scene contact" id="contact" data-shape="links">
+      <div class="copy">
+        <h2>Let's connect.</h2>
+        <p>I'm open to backend and platform roles, especially where someone has to work out what to build as well as build it.</p>
+        <p class="actions"><a class="btn" href="mailto:diwakargupta815@gmail.com">diwakargupta815@gmail.com</a><button type="button" class="btn line" id="copyEmail" data-email="diwakargupta815@gmail.com">Copy address</button></p>
+        <p class="links"><a href="https://linkedin.com/in/diwakargupta0/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Diwakar-Gupta" target="_blank" rel="noopener">GitHub</a><a href="https://drive.google.com/file/d/12HjAHrzkFlN9edmkt3uvvyck_C3hQrsW/view" target="_blank" rel="noopener">Résumé</a></p>
+        <p class="copyright">© <span id="year">2026</span> Diwakar Gupta</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="palette" aria-label="Jump to">
+    <input id="palInput" type="text" placeholder="Jump to a section or project" autocomplete="off" spellcheck="false" aria-label="Search" aria-controls="palList" />
+    <ul id="palList" role="listbox"></ul>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="../system-design.js?v=2026.12.27"></script>
+  <script src="main.js?v=2026.12.27"></script>
+</body>
+</html>
